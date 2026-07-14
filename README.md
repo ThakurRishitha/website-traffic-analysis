@@ -100,20 +100,6 @@ The project includes visualizations for:
 
 ---
 
-## 📁 Project Structure
-
-```
-website-traffic-analysis/
-│
-├── traffic.csv
-├── Website_Traffic_Analysis.ipynb
-├── Website_Traffic_Analysis_Report.docx
-├── README.md
-└── images/
-```
-
----
-
 ## ▶️ How to Run
 
 1. Clone this repository.
